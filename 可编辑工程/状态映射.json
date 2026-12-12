@@ -1,0 +1,830 @@
+{
+  "theme": "士小信·大表情版",
+  "sizes": [
+    32,
+    48,
+    64,
+    128,
+    256
+  ],
+  "preferredSize": 64,
+  "coordinateSystem": "左上角为 (0,0)，向右和向下为正。热点属于最终画布，取景框的右、下边界不含端点。",
+  "states": [
+    {
+      "role": "Arrow",
+      "name": "普通选择",
+      "file": "arrow.cur",
+      "pose": "双翼抱住箭身，抬眼看向左上角",
+      "atlas": "原画图集/01_拥抱与等待.png",
+      "atlasCrop": [
+        20,
+        2,
+        618,
+        614
+      ],
+      "atlasAnchor": [
+        48,
+        86
+      ],
+      "master": "透明母版/Arrow.png",
+      "masterAnchor": [
+        6,
+        75
+      ],
+      "sourceProject": "codex_theme",
+      "source": "wallpaper-engine-shixiaoxin/02-layers/character/v3/m2-3d-toy-run/frames-2x/waving/01.png",
+      "sourceCopy": "源素材/codex_theme/waving_01.png",
+      "reference": "角色参考/Arrow.png",
+      "hotspots": {
+        "32": [
+          2,
+          5
+        ],
+        "48": [
+          2,
+          7
+        ],
+        "64": [
+          3,
+          9
+        ],
+        "128": [
+          4,
+          19
+        ],
+        "256": [
+          9,
+          37
+        ]
+      }
+    },
+    {
+      "role": "Help",
+      "name": "帮助选择",
+      "file": "help.cur",
+      "pose": "歪头挠脑，睁大眼睛望向箭尖",
+      "atlas": "原画图集/06_圆弧轮廓与精确选择.png",
+      "atlasCrop": [
+        644,
+        55,
+        1190,
+        628
+      ],
+      "atlasAnchor": [
+        678,
+        113
+      ],
+      "master": "透明母版/Help.png",
+      "masterAnchor": [
+        8,
+        36
+      ],
+      "sourceProject": "codex_theme",
+      "source": "士小信聊天表情与壁纸/静态表情/04_啊？.png",
+      "sourceCopy": "源素材/codex_theme/04_啊？.png",
+      "reference": "角色参考/Help.png",
+      "hotspots": {
+        "32": [
+          2,
+          3
+        ],
+        "48": [
+          2,
+          5
+        ],
+        "64": [
+          2,
+          6
+        ],
+        "128": [
+          5,
+          12
+        ],
+        "256": [
+          9,
+          23
+        ]
+      }
+    },
+    {
+      "role": "AppStarting",
+      "name": "后台运行",
+      "file": "appstarting.cur",
+      "pose": "抱着箭头向前冲，右上方显示等待环",
+      "atlas": "原画图集/05_近景与选择.png",
+      "atlasCrop": [
+        18,
+        675,
+        596,
+        1247
+      ],
+      "atlasAnchor": [
+        41,
+        694
+      ],
+      "master": "透明母版/AppStarting.png",
+      "masterAnchor": [
+        5,
+        5
+      ],
+      "sourceProject": "codex_theme",
+      "source": "wallpaper-engine-shixiaoxin/02-layers/character/v3/m2-3d-toy-run/frames-2x/running-right/02.png",
+      "sourceCopy": "源素材/codex_theme/running-right_02.png",
+      "reference": "角色参考/AppStarting.png",
+      "hotspots": {
+        "32": [
+          1,
+          2
+        ],
+        "48": [
+          2,
+          2
+        ],
+        "64": [
+          2,
+          2
+        ],
+        "128": [
+          4,
+          4
+        ],
+        "256": [
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "role": "Wait",
+      "name": "忙碌",
+      "file": "wait.cur",
+      "pose": "双翅搭在钟沿，闭眼小憩",
+      "atlas": "原画图集/06_圆弧轮廓与精确选择.png",
+      "atlasCrop": [
+        129,
+        26,
+        540,
+        653
+      ],
+      "atlasAnchor": [
+        334,
+        451
+      ],
+      "master": "透明母版/Wait.png",
+      "masterAnchor": [
+        184,
+        401
+      ],
+      "sourceProject": "sxx",
+      "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_waiting_03.png",
+      "sourceCopy": "源素材/sxx/pet3d_waiting_03.png",
+      "reference": "角色参考/Wait.png",
+      "hotspots": {
+        "32": [
+          16,
+          21
+        ],
+        "48": [
+          24,
+          32
+        ],
+        "64": [
+          32,
+          43
+        ],
+        "128": [
+          64,
+          87
+        ],
+        "256": [
+          128,
+          174
+        ]
+      }
+    },
+    {
+      "role": "Crosshair",
+      "name": "精确选择",
+      "file": "crosshair.cur",
+      "pose": "单眼瞄准，翼尖扶住准星右端",
+      "atlas": "原画图集/06_圆弧轮廓与精确选择.png",
+      "atlasCrop": [
+        57,
+        691,
+        621,
+        1215
+      ],
+      "atlasAnchor": [
+        196,
+        853
+      ],
+      "master": "透明母版/Crosshair.png",
+      "masterAnchor": [
+        120,
+        137
+      ],
+      "sourceProject": "codex_theme",
+      "source": "wallpaper-engine-shixiaoxin/02-layers/character/v3/m2-3d-toy-run/frames-2x/look-row-10/02.png",
+      "sourceCopy": "源素材/codex_theme/look-row-10_02.png",
+      "reference": "角色参考/Crosshair.png",
+      "hotspots": {
+        "32": [
+          8,
+          9
+        ],
+        "48": [
+          12,
+          13
+        ],
+        "64": [
+          15,
+          17
+        ],
+        "128": [
+          31,
+          35
+        ],
+        "256": [
+          62,
+          69
+        ]
+      }
+    },
+    {
+      "role": "IBeam",
+      "name": "文本选择",
+      "file": "ibeam.cur",
+      "pose": "从底部横线旁探头看字",
+      "atlas": "原画图集/06_圆弧轮廓与精确选择.png",
+      "atlasCrop": [
+        689,
+        694,
+        1190,
+        1222
+      ],
+      "atlasAnchor": [
+        785,
+        947
+      ],
+      "master": "透明母版/IBeam.png",
+      "masterAnchor": [
+        76,
+        235
+      ],
+      "sourceProject": "sxx",
+      "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_write_note_01.png",
+      "sourceCopy": "源素材/sxx/pet3d_write_note_01.png",
+      "reference": "角色参考/IBeam.png",
+      "hotspots": {
+        "32": [
+          6,
+          15
+        ],
+        "48": [
+          8,
+          23
+        ],
+        "64": [
+          11,
+          31
+        ],
+        "128": [
+          22,
+          62
+        ],
+        "256": [
+          45,
+          125
+        ]
+      }
+    },
+    {
+      "role": "NWPen",
+      "name": "手写",
+      "file": "nwpen.cur",
+      "pose": "低头握住铅笔，视线落在笔尖",
+      "atlas": "原画图集/02_疑问与书写.png",
+      "atlasCrop": [
+        65,
+        635,
+        595,
+        1254
+      ],
+      "atlasAnchor": [
+        131,
+        1241
+      ],
+      "master": "透明母版/NWPen.png",
+      "masterAnchor": [
+        45,
+        590
+      ],
+      "sourceProject": "sxx",
+      "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_write_note_04.png",
+      "sourceCopy": "源素材/sxx/pet3d_write_note_04.png",
+      "reference": "角色参考/NWPen.png",
+      "hotspots": {
+        "32": [
+          4,
+          29
+        ],
+        "48": [
+          6,
+          45
+        ],
+        "64": [
+          7,
+          61
+        ],
+        "128": [
+          13,
+          123
+        ],
+        "256": [
+          25,
+          248
+        ]
+      }
+    },
+    {
+      "role": "No",
+      "name": "不可用",
+      "file": "no.cur",
+      "pose": "皱眉交叉双翼，禁止环置于左下",
+      "atlas": "原画图集/05_近景与选择.png",
+      "atlasCrop": [
+        21,
+        5,
+        601,
+        665
+      ],
+      "atlasAnchor": [
+        162,
+        530
+      ],
+      "master": "透明母版/No.png",
+      "masterAnchor": [
+        120,
+        512
+      ],
+      "sourceProject": "codex_theme",
+      "source": "士小信聊天表情与壁纸/静态表情/15_这个不行.png",
+      "sourceCopy": "源素材/codex_theme/15_这个不行.png",
+      "reference": "角色参考/No.png",
+      "hotspots": {
+        "32": [
+          9,
+          24
+        ],
+        "48": [
+          13,
+          37
+        ],
+        "64": [
+          17,
+          50
+        ],
+        "128": [
+          35,
+          100
+        ],
+        "256": [
+          71,
+          202
+        ]
+      }
+    },
+    {
+      "role": "SizeNS",
+      "name": "垂直调整",
+      "file": "sizens.cur",
+      "pose": "双翼攀住竖杆，仰头向上看",
+      "atlas": "原画图集/03_方向调整.png",
+      "atlasCrop": [
+        21,
+        5,
+        619,
+        631
+      ],
+      "atlasAnchor": [
+        144,
+        326
+      ],
+      "master": "透明母版/SizeNS.png",
+      "masterAnchor": [
+        103,
+        303
+      ],
+      "sourceProject": "sxx",
+      "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_victory_02.png",
+      "sourceCopy": "源素材/sxx/pet3d_victory_02.png",
+      "reference": "角色参考/SizeNS.png",
+      "hotspots": {
+        "32": [
+          7,
+          16
+        ],
+        "48": [
+          11,
+          24
+        ],
+        "64": [
+          14,
+          32
+        ],
+        "128": [
+          28,
+          64
+        ],
+        "256": [
+          56,
+          128
+        ]
+      }
+    },
+    {
+      "role": "SizeWE",
+      "name": "水平调整",
+      "file": "sizewe.cur",
+      "pose": "笑着向两边拉开横杆",
+      "atlas": "原画图集/03_方向调整.png",
+      "atlasCrop": [
+        618,
+        5,
+        1242,
+        630
+      ],
+      "atlasAnchor": [
+        925,
+        538
+      ],
+      "master": "透明母版/SizeWE.png",
+      "masterAnchor": [
+        299,
+        514
+      ],
+      "sourceProject": "codex_theme",
+      "source": "士小信聊天表情与壁纸/静态表情/27_抱一下.png",
+      "sourceCopy": "源素材/codex_theme/27_抱一下.png",
+      "reference": "角色参考/SizeWE.png",
+      "hotspots": {
+        "32": [
+          16,
+          25
+        ],
+        "48": [
+          24,
+          39
+        ],
+        "64": [
+          32,
+          53
+        ],
+        "128": [
+          64,
+          106
+        ],
+        "256": [
+          128,
+          213
+        ]
+      }
+    },
+    {
+      "role": "SizeNWSE",
+      "name": "西北–东南调整",
+      "file": "sizenwse.cur",
+      "pose": "皱眉使劲把斜杆向左上拉",
+      "atlas": "原画图集/03_方向调整.png",
+      "atlasCrop": [
+        17,
+        630,
+        615,
+        1254
+      ],
+      "atlasAnchor": [
+        268,
+        1007
+      ],
+      "master": "透明母版/SizeNWSE.png",
+      "masterAnchor": [
+        231,
+        374
+      ],
+      "sourceProject": "sxx",
+      "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_running_left_03.png",
+      "sourceCopy": "源素材/sxx/pet3d_running_left_03.png",
+      "reference": "角色参考/SizeNWSE.png",
+      "hotspots": {
+        "32": [
+          13,
+          19
+        ],
+        "48": [
+          20,
+          29
+        ],
+        "64": [
+          27,
+          39
+        ],
+        "128": [
+          54,
+          78
+        ],
+        "256": [
+          108,
+          156
+        ]
+      }
+    },
+    {
+      "role": "SizeNESW",
+      "name": "东北–西南调整",
+      "file": "sizenesw.cur",
+      "pose": "朝右上方仰头用力抬起斜杆",
+      "atlas": "原画图集/03_方向调整.png",
+      "atlasCrop": [
+        617,
+        630,
+        1235,
+        1254
+      ],
+      "atlasAnchor": [
+        970,
+        1010
+      ],
+      "master": "透明母版/SizeNESW.png",
+      "masterAnchor": [
+        341,
+        377
+      ],
+      "sourceProject": "codex_theme",
+      "source": "wallpaper-engine-shixiaoxin/02-layers/character/v3/m2-3d-toy-run/frames-2x/running-right/07.png",
+      "sourceCopy": "源素材/codex_theme/running-right_07.png",
+      "reference": "角色参考/SizeNESW.png",
+      "hotspots": {
+        "32": [
+          18,
+          19
+        ],
+        "48": [
+          27,
+          29
+        ],
+        "64": [
+          36,
+          39
+        ],
+        "128": [
+          73,
+          78
+        ],
+        "256": [
+          146,
+          157
+        ]
+      }
+    },
+    {
+      "role": "SizeAll",
+      "name": "移动",
+      "file": "sizeall.cur",
+      "pose": "一翅腾起，另一翅抓住四向箭头",
+      "atlas": "原画图集/04_移动与定位.png",
+      "atlasCrop": [
+        635,
+        0,
+        1244,
+        630
+      ],
+      "atlasAnchor": [
+        866,
+        417
+      ],
+      "master": "透明母版/SizeAll.png",
+      "masterAnchor": [
+        212,
+        409
+      ],
+      "sourceProject": "sxx",
+      "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_jumping_01.png",
+      "sourceCopy": "源素材/sxx/pet3d_jumping_01.png",
+      "reference": "角色参考/SizeAll.png",
+      "hotspots": {
+        "32": [
+          12,
+          20
+        ],
+        "48": [
+          18,
+          31
+        ],
+        "64": [
+          24,
+          42
+        ],
+        "128": [
+          49,
+          84
+        ],
+        "256": [
+          99,
+          169
+        ]
+      }
+    },
+    {
+      "role": "UpArrow",
+      "name": "候选选择",
+      "file": "uparrow.cur",
+      "pose": "托住单箭头向上仰望",
+      "atlas": "原画图集/04_移动与定位.png",
+      "atlasCrop": [
+        34,
+        636,
+        609,
+        1252
+      ],
+      "atlasAnchor": [
+        150,
+        657
+      ],
+      "master": "透明母版/UpArrow.png",
+      "masterAnchor": [
+        98,
+        2
+      ],
+      "sourceProject": "codex_theme",
+      "source": "wallpaper-engine-shixiaoxin/02-layers/character/v3/m2-3d-toy-run/frames-2x/look-cardinals/00.png",
+      "sourceCopy": "源素材/codex_theme/look-cardinals_00.png",
+      "reference": "角色参考/UpArrow.png",
+      "hotspots": {
+        "32": [
+          7,
+          1
+        ],
+        "48": [
+          10,
+          2
+        ],
+        "64": [
+          14,
+          2
+        ],
+        "128": [
+          27,
+          4
+        ],
+        "256": [
+          55,
+          7
+        ]
+      }
+    },
+    {
+      "role": "Hand",
+      "name": "链接选择",
+      "file": "hand.cur",
+      "pose": "眨眼向左伸翼，指尖点击",
+      "atlas": "原画图集/01_拥抱与等待.png",
+      "atlasCrop": [
+        635,
+        4,
+        1254,
+        619
+      ],
+      "atlasAnchor": [
+        653,
+        368
+      ],
+      "master": "透明母版/Hand.png",
+      "masterAnchor": [
+        2,
+        351
+      ],
+      "sourceProject": "sxx",
+      "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_point_hologram_03.png",
+      "sourceCopy": "源素材/sxx/pet3d_point_hologram_03.png",
+      "reference": "角色参考/Hand.png",
+      "hotspots": {
+        "32": [
+          2,
+          19
+        ],
+        "48": [
+          2,
+          28
+        ],
+        "64": [
+          2,
+          38
+        ],
+        "128": [
+          4,
+          76
+        ],
+        "256": [
+          7,
+          153
+        ]
+      }
+    },
+    {
+      "role": "Pin",
+      "name": "位置选择",
+      "file": "pin.cur",
+      "pose": "抱住红色定位标记向下看",
+      "atlas": "原画图集/04_移动与定位.png",
+      "atlasCrop": [
+        622,
+        631,
+        1244,
+        1247
+      ],
+      "atlasAnchor": [
+        777,
+        1221
+      ],
+      "master": "透明母版/Pin.png",
+      "masterAnchor": [
+        136,
+        578
+      ],
+      "sourceProject": "codex_theme",
+      "source": "wallpaper-engine-shixiaoxin/02-layers/character/v3/m2-3d-toy-run/frames-2x/review/04.png",
+      "sourceCopy": "源素材/codex_theme/review_04.png",
+      "reference": "角色参考/Pin.png",
+      "hotspots": {
+        "32": [
+          8,
+          29
+        ],
+        "48": [
+          12,
+          45
+        ],
+        "64": [
+          16,
+          61
+        ],
+        "128": [
+          31,
+          123
+        ],
+        "256": [
+          63,
+          248
+        ]
+      }
+    },
+    {
+      "role": "Person",
+      "name": "人员选择",
+      "file": "person.cur",
+      "pose": "敬礼并举起头像徽记，以手形的食指点击",
+      "atlas": "原画图集/02_疑问与书写.png",
+      "atlasCrop": [
+        643,
+        631,
+        1218,
+        1254
+      ],
+      "atlasAnchor": [
+        739,
+        971
+      ],
+      "master": "透明母版/Person.png",
+      "masterAnchor": [
+        79,
+        327
+      ],
+      "sourceProject": "sxx",
+      "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_salute_02.png",
+      "sourceCopy": "源素材/sxx/pet3d_salute_02.png",
+      "reference": "角色参考/Person.png",
+      "hotspots": {
+        "32": [
+          6,
+          17
+        ],
+        "48": [
+          9,
+          26
+        ],
+        "64": [
+          12,
+          35
+        ],
+        "128": [
+          25,
+          70
+        ],
+        "256": [
+          50,
+          140
+        ]
+      }
+    }
+  ]
+}

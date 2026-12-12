@@ -1,0 +1,12 @@
+# 安装前备份只保留在本机
+/应用前备份/
+*.reg
+
+# 构建时会从成品逐帧解出这些 PNG
+/可编辑工程/验收/回读/
+__pycache__/
+*.py[cod]
+.venv/
+Thumbs.db
+Desktop.ini
+.DS_Store

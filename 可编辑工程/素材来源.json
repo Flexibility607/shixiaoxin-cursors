@@ -1,0 +1,328 @@
+{
+  "Arrow": {
+    "project": "codex_theme",
+    "source": "wallpaper-engine-shixiaoxin/02-layers/character/v3/m2-3d-toy-run/frames-2x/waving/01.png",
+    "copy": "源素材/codex_theme/waving_01.png",
+    "sha256": "24f125362f811f337e88bc00a920bcaad414056b530a155bd081604f6d1dc6ad",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      43,
+      10,
+      340,
+      406
+    ],
+    "cutout": "角色参考/Arrow.png",
+    "pose": "抬起左翅朝箭尖招手"
+  },
+  "Help": {
+    "project": "codex_theme",
+    "source": "士小信聊天表情与壁纸/静态表情/04_啊？.png",
+    "copy": "源素材/codex_theme/04_啊？.png",
+    "sha256": "4c687e9e26b6e3b256113b8a11fc63724ce5d6902139c6d65bd862e9cdb00b26",
+    "original_size": [
+      512,
+      512
+    ],
+    "crop": [
+      111,
+      16,
+      400,
+      429
+    ],
+    "cutout": "角色参考/Help.png",
+    "pose": "偏头张嘴，歪斜的镜框显出疑惑",
+    "alpha_component_seed": [
+      256,
+      190
+    ]
+  },
+  "AppStarting": {
+    "project": "codex_theme",
+    "source": "wallpaper-engine-shixiaoxin/02-layers/character/v3/m2-3d-toy-run/frames-2x/running-right/02.png",
+    "copy": "源素材/codex_theme/running-right_02.png",
+    "sha256": "08eb817a03d0f41de12313d7b44aeb65c3f3dfd31f90d322347367ea7eebe670",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      55,
+      39,
+      327,
+      394
+    ],
+    "cutout": "角色参考/AppStarting.png",
+    "pose": "朝右小跑，前腿抬起"
+  },
+  "Wait": {
+    "project": "sxx",
+    "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_waiting_03.png",
+    "copy": "源素材/sxx/pet3d_waiting_03.png",
+    "sha256": "00fc58eb917b00556fe4ef9bfa19de748c111ff04664f1bcfd1d7465430b45d5",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      63,
+      31,
+      320,
+      406
+    ],
+    "cutout": "角色参考/Wait.png",
+    "pose": "双眼闭合，双翅轻垂"
+  },
+  "Crosshair": {
+    "project": "codex_theme",
+    "source": "wallpaper-engine-shixiaoxin/02-layers/character/v3/m2-3d-toy-run/frames-2x/look-row-10/02.png",
+    "copy": "源素材/codex_theme/look-row-10_02.png",
+    "sha256": "d14348bb915f3af23c3cef93e8d9769f192443dabe3db229a593604ac2082dd2",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      57,
+      34,
+      326,
+      406
+    ],
+    "cutout": "角色参考/Crosshair.png",
+    "pose": "侧头向左下方观察"
+  },
+  "IBeam": {
+    "project": "sxx",
+    "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_write_note_01.png",
+    "copy": "源素材/sxx/pet3d_write_note_01.png",
+    "sha256": "61aea4453cef0f697eabbff6320debfb8e02b6e6c6d1f5963bccdaae68bf26d6",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      66,
+      10,
+      317,
+      406
+    ],
+    "cutout": "角色参考/IBeam.png",
+    "pose": "执笔看向纸页"
+  },
+  "NWPen": {
+    "project": "sxx",
+    "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_write_note_04.png",
+    "copy": "源素材/sxx/pet3d_write_note_04.png",
+    "sha256": "5253960343fd800663d5a0f4f73772ef3e7d6447e64cf30eea0986868986a3c2",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      62,
+      38,
+      321,
+      406
+    ],
+    "cutout": "角色参考/NWPen.png",
+    "pose": "低头在便笺上落笔",
+    "anchor": [
+      78,
+      267
+    ]
+  },
+  "No": {
+    "project": "codex_theme",
+    "source": "士小信聊天表情与壁纸/静态表情/15_这个不行.png",
+    "copy": "源素材/codex_theme/15_这个不行.png",
+    "sha256": "8620ca1a7e3815e09cf9a39b28a0f7ae0acb3ec654abf3e79e7ffa983f381506",
+    "original_size": [
+      512,
+      512
+    ],
+    "crop": [
+      138,
+      16,
+      373,
+      428
+    ],
+    "cutout": "角色参考/No.png",
+    "pose": "皱眉，双翅在胸前交叉拒绝",
+    "alpha_component_seed": [
+      256,
+      190
+    ]
+  },
+  "SizeNS": {
+    "project": "sxx",
+    "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_victory_02.png",
+    "copy": "源素材/sxx/pet3d_victory_02.png",
+    "sha256": "d10fe583ba1d9a13d2f0a9d9947006d6f9257db55e15cae5379356b3da84f04d",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      74,
+      44,
+      310,
+      348
+    ],
+    "cutout": "角色参考/SizeNS.png",
+    "pose": "双翅上举，抬身起跳"
+  },
+  "SizeWE": {
+    "project": "codex_theme",
+    "source": "士小信聊天表情与壁纸/静态表情/27_抱一下.png",
+    "copy": "源素材/codex_theme/27_抱一下.png",
+    "sha256": "343eefdd8f398105ae7f4f8066bdb43adcdb5d7ba1f12e529957a3329f9f7ff1",
+    "original_size": [
+      512,
+      512
+    ],
+    "crop": [
+      67,
+      16,
+      444,
+      428
+    ],
+    "cutout": "角色参考/SizeWE.png",
+    "pose": "双翅向左右展开迎接拥抱",
+    "alpha_component_seed": [
+      256,
+      190
+    ]
+  },
+  "SizeNWSE": {
+    "project": "sxx",
+    "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_running_left_03.png",
+    "copy": "源素材/sxx/pet3d_running_left_03.png",
+    "sha256": "951fa04179469857fd5fe500d6c12378cc63e22d649e1d7d1a49b12b63f4ed32",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      66,
+      10,
+      317,
+      345
+    ],
+    "cutout": "角色参考/SizeNWSE.png",
+    "pose": "向左迈步，前足稍低于后足"
+  },
+  "SizeNESW": {
+    "project": "codex_theme",
+    "source": "wallpaper-engine-shixiaoxin/02-layers/character/v3/m2-3d-toy-run/frames-2x/running-right/07.png",
+    "copy": "源素材/codex_theme/running-right_07.png",
+    "sha256": "97cffff32ab9a8983fddce24e48bdbfc65d7075b92f2cf1e06a746a760d87c01",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      58,
+      16,
+      324,
+      366
+    ],
+    "cutout": "角色参考/SizeNESW.png",
+    "pose": "朝右跃步，双脚腾空"
+  },
+  "SizeAll": {
+    "project": "sxx",
+    "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_jumping_01.png",
+    "copy": "源素材/sxx/pet3d_jumping_01.png",
+    "sha256": "8dd0da6054a585fc7cad4d749fc37e540839374dd25ef878a4198845b0b95013",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      81,
+      84,
+      303,
+      342
+    ],
+    "cutout": "角色参考/SizeAll.png",
+    "pose": "展开双翅起跳"
+  },
+  "UpArrow": {
+    "project": "codex_theme",
+    "source": "wallpaper-engine-shixiaoxin/02-layers/character/v3/m2-3d-toy-run/frames-2x/look-cardinals/00.png",
+    "copy": "源素材/codex_theme/look-cardinals_00.png",
+    "sha256": "cc173c0ec4897871b9411243072402ff3f76bb865f65e34360ef0cf414155d00",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      52,
+      10,
+      332,
+      406
+    ],
+    "cutout": "角色参考/UpArrow.png",
+    "pose": "仰头望向正上方"
+  },
+  "Hand": {
+    "project": "sxx",
+    "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_point_hologram_03.png",
+    "copy": "源素材/sxx/pet3d_point_hologram_03.png",
+    "sha256": "762d7dbd27e028e7727c130a0ff27e07d685707888c52bac0a193078640d1079",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      22,
+      10,
+      361,
+      406
+    ],
+    "cutout": "角色参考/Hand.png",
+    "pose": "身体侧转，左伸翅尖直接指向链接",
+    "anchor": [
+      0,
+      196
+    ]
+  },
+  "Pin": {
+    "project": "codex_theme",
+    "source": "wallpaper-engine-shixiaoxin/02-layers/character/v3/m2-3d-toy-run/frames-2x/review/04.png",
+    "copy": "源素材/codex_theme/review_04.png",
+    "sha256": "8d32151afa4101fb99476b1439b059015b46979a359c1ed1c4336777a2955793",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      60,
+      19,
+      322,
+      404
+    ],
+    "cutout": "角色参考/Pin.png",
+    "pose": "低头指向前下方"
+  },
+  "Person": {
+    "project": "sxx",
+    "source": "output/shixiaoxin-asset-library/assets/animation/3d/frames/pet3d_salute_02.png",
+    "copy": "源素材/sxx/pet3d_salute_02.png",
+    "sha256": "c9e8066b04d6737d2185c18e8fa3152d9c95e14ad4b2cc8280a238e1b8284ac2",
+    "original_size": [
+      384,
+      416
+    ],
+    "crop": [
+      48,
+      10,
+      335,
+      406
+    ],
+    "cutout": "角色参考/Person.png",
+    "pose": "举翅至眼镜旁敬礼"
+  }
+}
